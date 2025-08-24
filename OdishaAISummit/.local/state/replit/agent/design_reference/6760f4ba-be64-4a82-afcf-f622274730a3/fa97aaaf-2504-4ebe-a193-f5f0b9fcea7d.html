@@ -1,0 +1,914 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odisha AI Summit 2025 - Shaping the Future of AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'odisha-green': {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            200: '#bbf7d0',
+                            300: '#86efac',
+                            400: '#4ade80',
+                            500: '#22c55e',
+                            600: '#16a34a',
+                            700: '#166534',
+                            800: '#064e3b',
+                            900: '#052e16'
+                        },
+                        'odisha-gold': {
+                            50: '#fffbeb',
+                            100: '#fef3c7',
+                            200: '#fde68a',
+                            300: '#fcd34d',
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                            800: '#92400e',
+                            900: '#78350f'
+                        },
+                        'magic-purple': {
+                            500: '#7c3aed',
+                            600: '#6d28d9'
+                        }
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif'],
+                        'poppins': ['Poppins', 'sans-serif']
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 2s ease-in-out infinite alternate',
+                        'particle': 'particle 8s linear infinite'
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        @keyframes glow {
+            from { box-shadow: 0 0 20px #eab308; }
+            to { box-shadow: 0 0 30px #eab308, 0 0 40px #eab308; }
+        }
+        
+        @keyframes particle {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+        }
+        
+        .hero-bg {
+            background: linear-gradient(135deg, #064e3b 0%, #166534 50%, #d97706 100%);
+        }
+        
+        .cultural-pattern {
+            background-image: 
+                radial-gradient(circle at 25% 25%, #fbbf24 2px, transparent 2px),
+                radial-gradient(circle at 75% 75%, #fbbf24 1px, transparent 1px);
+            background-size: 50px 50px;
+            background-position: 0 0, 25px 25px;
+        }
+        
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: #eab308;
+            border-radius: 50%;
+            animation: particle linear infinite;
+        }
+        
+        .speaker-card {
+            transition: all 0.3s ease;
+        }
+        
+        .speaker-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(234, 179, 8, 0.3);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 50%;
+            background-color: #eab308;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white font-inter overflow-x-hidden">
+    <!-- Particle Background -->
+    <div class="fixed inset-0 pointer-events-none">
+        <div class="particle" style="left: 10%; animation-delay: 0s; animation-duration: 8s;"></div>
+        <div class="particle" style="left: 20%; animation-delay: 1s; animation-duration: 10s;"></div>
+        <div class="particle" style="left: 30%; animation-delay: 2s; animation-duration: 7s;"></div>
+        <div class="particle" style="left: 40%; animation-delay: 3s; animation-duration: 9s;"></div>
+        <div class="particle" style="left: 50%; animation-delay: 4s; animation-duration: 8s;"></div>
+        <div class="particle" style="left: 60%; animation-delay: 5s; animation-duration: 11s;"></div>
+        <div class="particle" style="left: 70%; animation-delay: 6s; animation-duration: 9s;"></div>
+        <div class="particle" style="left: 80%; animation-delay: 7s; animation-duration: 8s;"></div>
+        <div class="particle" style="left: 90%; animation-delay: 8s; animation-duration: 10s;"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-slate-900/90 backdrop-blur-md border-b border-odisha-gold-600/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <i class="fas fa-robot text-odisha-gold-500 text-2xl mr-2"></i>
+                        <span class="font-poppins font-bold text-xl">Odisha AI Summit</span>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="#home" class="nav-link text-white hover:text-odisha-gold-400 px-3 py-2 text-sm font-medium">Home</a>
+                        <a href="#speakers" class="nav-link text-white hover:text-odisha-gold-400 px-3 py-2 text-sm font-medium">Speakers</a>
+                        <a href="#schedule" class="nav-link text-white hover:text-odisha-gold-400 px-3 py-2 text-sm font-medium">Schedule</a>
+                        <a href="#venue" class="nav-link text-white hover:text-odisha-gold-400 px-3 py-2 text-sm font-medium">Venue</a>
+                        <a href="#registration" class="nav-link text-white hover:text-odisha-gold-400 px-3 py-2 text-sm font-medium">Register</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button class="text-white hover:text-odisha-gold-400">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center hero-bg cultural-pattern">
+        <!-- Konark Sun Temple silhouette background -->
+        <div class="absolute inset-0 opacity-10">
+            <!-- Panoramic view of Konark Sun Temple with intricate architectural details -->
+            <img src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080" 
+                 alt="Konark Sun Temple architectural silhouette" 
+                 class="w-full h-full object-cover">
+        </div>
+        
+        <div class="relative z-10 text-center max-w-4xl mx-auto px-4">
+            <div class="mb-8">
+                <p class="text-odisha-gold-400 font-semibold text-lg mb-2">BHUBANESWAR</p>
+                <p class="text-odisha-gold-300 text-xl mb-4">March 15th + 16th 2025</p>
+            </div>
+            
+            <h1 class="font-poppins font-bold text-5xl md:text-7xl mb-6 leading-tight">
+                <span class="text-white">Odisha AI Summit</span><br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-odisha-gold-400 to-odisha-gold-600 animate-glow">
+                    Shaping the Future of AI
+                </span>
+            </h1>
+            
+            <p class="text-xl md:text-2xl text-gray-300 mb-8 font-light">
+                Kalinga Institute of Technology | Where Ancient Wisdom Meets Artificial Intelligence
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                <a href="#registration" class="bg-gradient-to-r from-odisha-gold-600 to-odisha-gold-500 hover:from-odisha-gold-700 hover:to-odisha-gold-600 text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 hover:scale-105 hover:shadow-lg animate-glow">
+                    Register Now
+                </a>
+                <a href="#speakers" class="border-2 border-odisha-gold-500 text-odisha-gold-400 hover:bg-odisha-gold-500 hover:text-white px-8 py-4 rounded-lg font-semibold text-lg transition-all duration-300 hover:scale-105">
+                    View Speakers
+                </a>
+            </div>
+        </div>
+        
+        <!-- Floating elements -->
+        <div class="absolute top-20 left-20 animate-float">
+            <i class="fas fa-dharmachakra text-odisha-gold-400 text-3xl opacity-30"></i>
+        </div>
+        <div class="absolute bottom-32 right-20 animate-float" style="animation-delay: 2s;">
+            <i class="fas fa-brain text-magic-purple-500 text-4xl opacity-40"></i>
+        </div>
+    </section>
+
+    <!-- Media Coverage -->
+    <section class="py-12 bg-slate-800/50">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-center text-gray-400 mb-8 text-sm font-medium">AS FEATURED IN</p>
+            <div class="flex flex-wrap justify-center items-center gap-8 opacity-60">
+                <span class="text-gray-500 font-semibold">The Times of India</span>
+                <span class="text-gray-500 font-semibold">Economic Times</span>
+                <span class="text-gray-500 font-semibold">Business Standard</span>
+                <span class="text-gray-500 font-semibold">India Today</span>
+                <span class="text-gray-500 font-semibold">NDTV</span>
+                <span class="text-gray-500 font-semibold">TechCrunch</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Overview -->
+    <section class="py-20 bg-gradient-to-b from-slate-900 to-slate-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-poppins font-bold mb-6">
+                    Share 2 days with the brightest minds in AI
+                </h2>
+                <p class="text-xl text-gray-300 mb-8">
+                    Get full access to all sessions, panels, network mixers, and cultural showcases.
+                </p>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12">
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-odisha-gold-500 mb-2">2 DAYS</div>
+                        <div class="text-gray-400">Immersive Experience</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-odisha-gold-500 mb-2">6 TRACKS</div>
+                        <div class="text-gray-400">Specialized Sessions</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl font-bold text-odisha-gold-500 mb-2">80+ SPEAKERS</div>
+                        <div class="text-gray-400">Industry Leaders</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Countdown Timer -->
+            <div class="bg-gradient-to-r from-odisha-green-800 to-slate-800 rounded-2xl p-8 mb-12">
+                <div class="text-center">
+                    <h3 class="text-2xl font-semibold mb-6 text-odisha-gold-400">EARLY BIRD ENDS IN</h3>
+                    <div class="grid grid-cols-4 gap-4 max-w-md mx-auto">
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white" id="days">120</div>
+                            <div class="text-sm text-gray-400">Days</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white" id="hours">18</div>
+                            <div class="text-sm text-gray-400">Hours</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white" id="minutes">35</div>
+                            <div class="text-sm text-gray-400">Minutes</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-3xl font-bold text-white" id="seconds">42</div>
+                            <div class="text-sm text-gray-400">Seconds</div>
+                        </div>
+                    </div>
+                    <button class="mt-6 bg-odisha-gold-600 hover:bg-odisha-gold-700 text-white px-8 py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105">
+                        Register Now
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Speakers Section -->
+    <section id="speakers" class="py-20 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-poppins font-bold mb-6">Speakers</h2>
+                <p class="text-xl text-odisha-gold-400 font-semibold">CLICK ON A LEADER FOR MORE INFO!</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+                <!-- Speaker Cards -->
+                <div class="speaker-card bg-gradient-to-b from-slate-800 to-slate-700 rounded-xl p-6 text-center cursor-pointer">
+                    <!-- AI research scientist in modern laboratory setting -->
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                         alt="Dr. Raj Patel - AI Research Lead" 
+                         class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="font-semibold text-white mb-1">Dr. Raj Patel</h3>
+                    <p class="text-sm text-gray-400 mb-2">Director of AI Research</p>
+                    <div class="bg-odisha-gold-600 rounded px-2 py-1 inline-block">
+                        <span class="text-xs text-white font-medium">IIT Delhi</span>
+                    </div>
+                </div>
+
+                <div class="speaker-card bg-gradient-to-b from-slate-800 to-slate-700 rounded-xl p-6 text-center cursor-pointer">
+                    <!-- Professional Indian woman in tech industry -->
+                    <img src="https://pixabay.com/get/g0c3dd1f5e8ce90c45bde98cb65a60d66c6f9066d7e5c0eff829c3ff3ec443c6dbcf52533ec216b6a0ec9c37e9c515532d5179bb18c332e48eef78e5c98125ae7_1280.jpg" 
+                         alt="Priya Sharma - ML Engineer" 
+                         class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="font-semibold text-white mb-1">Priya Sharma</h3>
+                    <p class="text-sm text-gray-400 mb-2">Chief ML Engineer</p>
+                    <div class="bg-odisha-green-600 rounded px-2 py-1 inline-block">
+                        <span class="text-xs text-white font-medium">Microsoft</span>
+                    </div>
+                </div>
+
+                <div class="speaker-card bg-gradient-to-b from-slate-800 to-slate-700 rounded-xl p-6 text-center cursor-pointer">
+                    <!-- Senior Indian technology executive -->
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                         alt="Arun Krishnan - AI Entrepreneur" 
+                         class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="font-semibold text-white mb-1">Arun Krishnan</h3>
+                    <p class="text-sm text-gray-400 mb-2">AI Entrepreneur</p>
+                    <div class="bg-magic-purple-600 rounded px-2 py-1 inline-block">
+                        <span class="text-xs text-white font-medium">Neural Tech</span>
+                    </div>
+                </div>
+
+                <div class="speaker-card bg-gradient-to-b from-slate-800 to-slate-700 rounded-xl p-6 text-center cursor-pointer">
+                    <!-- Data scientist in modern office environment -->
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                         alt="Dr. Meera Singh - Data Science Lead" 
+                         class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="font-semibold text-white mb-1">Dr. Meera Singh</h3>
+                    <p class="text-sm text-gray-400 mb-2">Data Science Lead</p>
+                    <div class="bg-odisha-gold-600 rounded px-2 py-1 inline-block">
+                        <span class="text-xs text-white font-medium">Google</span>
+                    </div>
+                </div>
+
+                <div class="speaker-card bg-gradient-to-b from-slate-800 to-slate-700 rounded-xl p-6 text-center cursor-pointer">
+                    <!-- Tech industry professional presenting at conference -->
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                         alt="Vikram Gupta - AI Product Manager" 
+                         class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="font-semibold text-white mb-1">Vikram Gupta</h3>
+                    <p class="text-sm text-gray-400 mb-2">AI Product Manager</p>
+                    <div class="bg-odisha-green-600 rounded px-2 py-1 inline-block">
+                        <span class="text-xs text-white font-medium">Amazon</span>
+                    </div>
+                </div>
+
+                <div class="speaker-card bg-gradient-to-b from-slate-800 to-slate-700 rounded-xl p-6 text-center cursor-pointer">
+                    <!-- Female technology researcher in laboratory -->
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                         alt="Dr. Ananya Bhatt - AI Ethics Expert" 
+                         class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="font-semibold text-white mb-1">Dr. Ananya Bhatt</h3>
+                    <p class="text-sm text-gray-400 mb-2">AI Ethics Expert</p>
+                    <div class="bg-magic-purple-600 rounded px-2 py-1 inline-block">
+                        <span class="text-xs text-white font-medium">Stanford</span>
+                    </div>
+                </div>
+
+                <div class="speaker-card bg-gradient-to-b from-slate-800 to-slate-700 rounded-xl p-6 text-center cursor-pointer">
+                    <!-- Startup founder in modern tech office -->
+                    <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                         alt="Sanjay Kumar - Tech Startup Founder" 
+                         class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="font-semibold text-white mb-1">Sanjay Kumar</h3>
+                    <p class="text-sm text-gray-400 mb-2">Startup Founder</p>
+                    <div class="bg-odisha-gold-600 rounded px-2 py-1 inline-block">
+                        <span class="text-xs text-white font-medium">AI Ventures</span>
+                    </div>
+                </div>
+
+                <div class="speaker-card bg-gradient-to-b from-slate-800 to-slate-700 rounded-xl p-6 text-center cursor-pointer">
+                    <!-- Research scientist working with AI technology -->
+                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                         alt="Dr. Ravi Nair - Computer Vision Expert" 
+                         class="w-20 h-20 rounded-full mx-auto mb-4 object-cover">
+                    <h3 class="font-semibold text-white mb-1">Dr. Ravi Nair</h3>
+                    <p class="text-sm text-gray-400 mb-2">Computer Vision Expert</p>
+                    <div class="bg-odisha-green-600 rounded px-2 py-1 inline-block">
+                        <span class="text-xs text-white font-medium">NVIDIA</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <p class="text-odisha-gold-400 text-lg font-semibold mb-4">New speakers announced each week</p>
+                <p class="text-gray-400 text-xl">50+ Speakers incoming!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Panel Highlight -->
+    <section class="py-20 bg-gradient-to-r from-odisha-green-900 to-slate-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="bg-slate-800/50 rounded-2xl p-8 lg:p-12">
+                <div class="text-center mb-8">
+                    <span class="text-odisha-gold-400 font-semibold text-lg">KEYNOTE PANEL</span>
+                    <h2 class="text-3xl lg:text-4xl font-poppins font-bold mt-4 mb-6">
+                        AI for Sustainable Development: Indian Innovation
+                    </h2>
+                    <p class="text-lg text-gray-300 max-w-4xl mx-auto">
+                        India is leading the charge in developing AI solutions for global challenges. This keynote panel brings together government leaders, tech innovators, and social entrepreneurs to discuss how artificial intelligence can drive sustainable development goals. From smart agriculture in rural areas to healthcare accessibility in urban centers, discover how Indian AI innovation is making a difference.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-12">
+                    <div class="text-center">
+                        <div class="mb-4">
+                            <span class="text-sm text-odisha-gold-400 font-semibold">MODERATOR</span>
+                        </div>
+                        <!-- Senior Indian policy expert in government setting -->
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                             alt="Dr. Kavitha Reddy - Policy Expert" 
+                             class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h3 class="font-semibold text-white text-lg">Dr. Kavitha Reddy</h3>
+                        <p class="text-odisha-gold-400 font-medium">AI Policy Expert</p>
+                        <div class="mt-2">
+                            <span class="bg-odisha-green-600 text-white px-3 py-1 rounded text-sm">NITI Aayog</span>
+                        </div>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="mb-4">
+                            <span class="text-sm text-odisha-gold-400 font-semibold">PANELIST</span>
+                        </div>
+                        <!-- Technology entrepreneur in startup environment -->
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                             alt="Rohit Sharma - Tech Entrepreneur" 
+                             class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h3 class="font-semibold text-white text-lg">Rohit Sharma</h3>
+                        <p class="text-odisha-gold-400 font-medium">Tech Entrepreneur</p>
+                        <div class="mt-2">
+                            <span class="bg-magic-purple-600 text-white px-3 py-1 rounded text-sm">AgriTech AI</span>
+                        </div>
+                    </div>
+
+                    <div class="text-center">
+                        <div class="mb-4">
+                            <span class="text-sm text-odisha-gold-400 font-semibold">PANELIST</span>
+                        </div>
+                        <!-- Healthcare innovation expert in medical setting -->
+                        <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=300&h=300" 
+                             alt="Dr. Sunita Patel - Healthcare AI Expert" 
+                             class="w-24 h-24 rounded-full mx-auto mb-4 object-cover">
+                        <h3 class="font-semibold text-white text-lg">Dr. Sunita Patel</h3>
+                        <p class="text-odisha-gold-400 font-medium">Healthcare AI Expert</p>
+                        <div class="mt-2">
+                            <span class="bg-odisha-gold-600 text-white px-3 py-1 rounded text-sm">AIIMS Delhi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule Section -->
+    <section id="schedule" class="py-20 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-poppins font-bold mb-6">Event Schedule</h2>
+                <p class="text-xl text-gray-300">Two days of immersive AI learning and networking</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <!-- Day 1 -->
+                <div class="bg-gradient-to-b from-slate-800 to-slate-700 rounded-xl p-8">
+                    <h3 class="text-2xl font-bold text-odisha-gold-400 mb-6 text-center">Day 1 - March 15th</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="border-l-4 border-odisha-gold-500 pl-6">
+                            <div class="text-odisha-gold-400 font-semibold">9:00 AM - 10:00 AM</div>
+                            <h4 class="text-xl font-semibold text-white mt-1">Registration & Welcome</h4>
+                            <p class="text-gray-400 mt-2">Traditional Odisha welcome ceremony with cultural performances</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-odisha-green-500 pl-6">
+                            <div class="text-odisha-green-400 font-semibold">10:00 AM - 11:30 AM</div>
+                            <h4 class="text-xl font-semibold text-white mt-1">Keynote: Future of AI in India</h4>
+                            <p class="text-gray-400 mt-2">Opening keynote by leading AI researcher</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-magic-purple-500 pl-6">
+                            <div class="text-magic-purple-400 font-semibold">11:45 AM - 12:45 PM</div>
+                            <h4 class="text-xl font-semibold text-white mt-1">AI in Healthcare Panel</h4>
+                            <p class="text-gray-400 mt-2">Transforming healthcare delivery with AI solutions</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-odisha-gold-500 pl-6">
+                            <div class="text-odisha-gold-400 font-semibold">2:00 PM - 3:30 PM</div>
+                            <h4 class="text-xl font-semibold text-white mt-1">Machine Learning Workshop</h4>
+                            <p class="text-gray-400 mt-2">Hands-on ML implementation for beginners</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-odisha-green-500 pl-6">
+                            <div class="text-odisha-green-400 font-semibold">4:00 PM - 5:30 PM</div>
+                            <h4 class="text-xl font-semibold text-white mt-1">Startup Showcase</h4>
+                            <p class="text-gray-400 mt-2">Innovative AI startups pitch their solutions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Day 2 -->
+                <div class="bg-gradient-to-b from-slate-800 to-slate-700 rounded-xl p-8">
+                    <h3 class="text-2xl font-bold text-odisha-gold-400 mb-6 text-center">Day 2 - March 16th</h3>
+                    
+                    <div class="space-y-6">
+                        <div class="border-l-4 border-odisha-gold-500 pl-6">
+                            <div class="text-odisha-gold-400 font-semibold">9:00 AM - 10:30 AM</div>
+                            <h4 class="text-xl font-semibold text-white mt-1">AI Ethics & Governance</h4>
+                            <p class="text-gray-400 mt-2">Responsible AI development and deployment</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-magic-purple-500 pl-6">
+                            <div class="text-magic-purple-400 font-semibold">10:45 AM - 12:15 PM</div>
+                            <h4 class="text-xl font-semibold text-white mt-1">Deep Learning Advances</h4>
+                            <p class="text-gray-400 mt-2">Latest breakthroughs in neural networks</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-odisha-green-500 pl-6">
+                            <div class="text-odisha-green-400 font-semibold">1:30 PM - 3:00 PM</div>
+                            <h4 class="text-xl font-semibold text-white mt-1">AI for Agriculture</h4>
+                            <p class="text-gray-400 mt-2">Smart farming solutions for sustainable agriculture</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-odisha-gold-500 pl-6">
+                            <div class="text-odisha-gold-400 font-semibold">3:30 PM - 4:30 PM</div>
+                            <h4 class="text-xl font-semibold text-white mt-1">Networking Session</h4>
+                            <p class="text-gray-400 mt-2">Connect with peers and industry leaders</p>
+                        </div>
+                        
+                        <div class="border-l-4 border-magic-purple-500 pl-6">
+                            <div class="text-magic-purple-400 font-semibold">4:45 PM - 6:00 PM</div>
+                            <h4 class="text-xl font-semibold text-white mt-1">Closing Ceremony</h4>
+                            <p class="text-gray-400 mt-2">Awards and cultural performances</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Venue Section -->
+    <section id="venue" class="py-20 bg-gradient-to-b from-slate-800 to-slate-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-poppins font-bold mb-6">Venue</h2>
+                <p class="text-xl text-gray-300">Experience AI innovation in the heart of Odisha</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <!-- Modern conference hall with traditional Odisha architectural elements -->
+                    <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
+                         alt="Modern conference venue with traditional Odisha architectural elements" 
+                         class="rounded-xl shadow-2xl w-full h-auto">
+                </div>
+                <div>
+                    <h3 class="text-3xl font-poppins font-bold text-white mb-6">
+                        Kalinga Institute of Technology
+                    </h3>
+                    <p class="text-lg text-gray-300 mb-6">
+                        Set in the culturally rich city of Bhubaneswar, KIIT University provides a perfect blend of modern technology infrastructure and traditional Odishan heritage. The state-of-the-art convention center features:
+                    </p>
+                    
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-odisha-gold-500 mr-3"></i>
+                            5,000 seat main auditorium with advanced AV systems
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-odisha-gold-500 mr-3"></i>
+                            12 breakout rooms for specialized sessions
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-odisha-gold-500 mr-3"></i>
+                            High-speed WiFi and live streaming capabilities
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-odisha-gold-500 mr-3"></i>
+                            Traditional Odishan architecture with modern amenities
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-check-circle text-odisha-gold-500 mr-3"></i>
+                            Easy accessibility from Biju Patnaik Airport
+                        </li>
+                    </ul>
+
+                    <div class="mt-8">
+                        <a href="#" class="bg-odisha-green-600 hover:bg-odisha-green-700 text-white px-6 py-3 rounded-lg font-semibold transition-all duration-300 inline-flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2"></i>
+                            View Location
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Registration Section -->
+    <section id="registration" class="py-20 bg-gradient-to-r from-odisha-green-900 via-slate-900 to-odisha-gold-900">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-poppins font-bold mb-6">Register Now</h2>
+                <p class="text-xl text-gray-300">Secure your spot at Odisha's premier AI conference</p>
+            </div>
+
+            <div class="bg-slate-800/80 backdrop-blur-md rounded-2xl p-8 lg:p-12">
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-300 mb-2">First Name</label>
+                            <input type="text" data-mock="true" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg text-white placeholder-gray-400 focus:border-odisha-gold-500 focus:ring-2 focus:ring-odisha-gold-500/20 transition-all duration-300" placeholder="Enter your first name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-300 mb-2">Last Name</label>
+                            <input type="text" data-mock="true" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg text-white placeholder-gray-400 focus:border-odisha-gold-500 focus:ring-2 focus:ring-odisha-gold-500/20 transition-all duration-300" placeholder="Enter your last name">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Email Address</label>
+                        <input type="email" data-mock="true" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg text-white placeholder-gray-400 focus:border-odisha-gold-500 focus:ring-2 focus:ring-odisha-gold-500/20 transition-all duration-300" placeholder="your.email@example.com">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Organization</label>
+                        <input type="text" data-mock="true" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg text-white placeholder-gray-400 focus:border-odisha-gold-500 focus:ring-2 focus:ring-odisha-gold-500/20 transition-all duration-300" placeholder="Your company or institution">
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Registration Type</label>
+                        <select data-mock="true" class="w-full px-4 py-3 bg-slate-700 border border-slate-600 rounded-lg text-white focus:border-odisha-gold-500 focus:ring-2 focus:ring-odisha-gold-500/20 transition-all duration-300">
+                            <option>Early Bird - ₹5,999</option>
+                            <option>Student - ₹2,999</option>
+                            <option>Academic - ₹4,999</option>
+                            <option>Corporate - ₹8,999</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Dietary Preferences</label>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <label class="flex items-center text-gray-300">
+                                <input type="checkbox" data-mock="true" class="mr-2 rounded border-slate-600 bg-slate-700 text-odisha-gold-500 focus:ring-odisha-gold-500">
+                                Vegetarian
+                            </label>
+                            <label class="flex items-center text-gray-300">
+                                <input type="checkbox" data-mock="true" class="mr-2 rounded border-slate-600 bg-slate-700 text-odisha-gold-500 focus:ring-odisha-gold-500">
+                                Vegan
+                            </label>
+                            <label class="flex items-center text-gray-300">
+                                <input type="checkbox" data-mock="true" class="mr-2 rounded border-slate-600 bg-slate-700 text-odisha-gold-500 focus:ring-odisha-gold-500">
+                                Jain
+                            </label>
+                            <label class="flex items-center text-gray-300">
+                                <input type="checkbox" data-mock="true" class="mr-2 rounded border-slate-600 bg-slate-700 text-odisha-gold-500 focus:ring-odisha-gold-500">
+                                No Preference
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="text-center pt-6">
+                        <button type="submit" data-event="click:handleRegistration" data-implementation="Should validate form and process payment" class="bg-gradient-to-r from-odisha-gold-600 to-odisha-gold-500 hover:from-odisha-gold-700 hover:to-odisha-gold-600 text-white px-12 py-4 rounded-lg font-semibold text-lg transition-all duration-300 hover:scale-105 hover:shadow-xl animate-glow">
+                            Complete Registration
+                        </button>
+                        <p class="text-sm text-gray-400 mt-4">
+                            By registering, you agree to our terms and conditions
+                        </p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cultural Heritage Section -->
+    <section class="py-20 bg-slate-900">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-poppins font-bold mb-6">
+                    Where <span class="text-odisha-gold-400">Heritage</span> Meets <span class="text-magic-purple-400">Innovation</span>
+                </h2>
+                <p class="text-xl text-gray-300">Experience the rich cultural legacy of Odisha alongside cutting-edge AI technology</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <!-- Traditional Odisha temple architecture with intricate stone carvings -->
+                    <img src="https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=400" 
+                         alt="Traditional Odisha temple architecture with intricate stone carvings" 
+                         class="rounded-xl shadow-lg w-full h-64 object-cover mb-6">
+                    <h3 class="text-2xl font-semibold text-white mb-4">Ancient Wisdom</h3>
+                    <p class="text-gray-300">
+                        Explore how traditional Odishan knowledge systems and computational thinking intersect with modern AI algorithms.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <!-- Puri Jagannath Temple with colorful festival celebrations -->
+                    <img src="https://pixabay.com/get/gfe634e74fc8ca7c6d5fb4e0ac373775684606b9ae67001e4b296212ebc8f2c886141dec69a9043a14923448c2b6ba30e7ed79ba18ef82f3fa475107c55c089cb_1280.jpg" 
+                         alt="Puri Jagannath Temple with colorful festival celebrations" 
+                         class="rounded-xl shadow-lg w-full h-64 object-cover mb-6">
+                    <h3 class="text-2xl font-semibold text-white mb-4">Cultural Innovation</h3>
+                    <p class="text-gray-300">
+                        Witness how AI is preserving and digitizing Odisha's rich cultural heritage, from classical dance to traditional arts.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <!-- Modern technology center with traditional Odisha architectural elements -->
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=600&h=400" 
+                         alt="Modern technology center with traditional architectural elements" 
+                         class="rounded-xl shadow-lg w-full h-64 object-cover mb-6">
+                    <h3 class="text-2xl font-semibold text-white mb-4">Future Vision</h3>
+                    <p class="text-gray-300">
+                        Discover how Odisha is becoming a hub for AI innovation while preserving its unique cultural identity.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 border-t border-slate-700 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-robot text-odisha-gold-500 text-2xl mr-2"></i>
+                        <span class="font-poppins font-bold text-xl text-white">Odisha AI Summit</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">
+                        Bridging ancient wisdom with artificial intelligence for a better tomorrow.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-odisha-gold-400 hover:text-odisha-gold-300 transition-colors">
+                            <i class="fab fa-twitter text-xl"></i>
+                        </a>
+                        <a href="#" class="text-odisha-gold-400 hover:text-odisha-gold-300 transition-colors">
+                            <i class="fab fa-linkedin text-xl"></i>
+                        </a>
+                        <a href="#" class="text-odisha-gold-400 hover:text-odisha-gold-300 transition-colors">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="#" class="text-odisha-gold-400 hover:text-odisha-gold-300 transition-colors">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#speakers" class="hover:text-odisha-gold-400 transition-colors">Speakers</a></li>
+                        <li><a href="#schedule" class="hover:text-odisha-gold-400 transition-colors">Schedule</a></li>
+                        <li><a href="#venue" class="hover:text-odisha-gold-400 transition-colors">Venue</a></li>
+                        <li><a href="#registration" class="hover:text-odisha-gold-400 transition-colors">Registration</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Event Info</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center">
+                            <i class="fas fa-calendar mr-2 text-odisha-gold-500"></i>
+                            March 15-16, 2025
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-map-marker-alt mr-2 text-odisha-gold-500"></i>
+                            KIIT University, Bhubaneswar
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2 text-odisha-gold-500"></i>
+                            info@odishaaisummit.com
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone mr-2 text-odisha-gold-500"></i>
+                            +91 674 123 4567
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Newsletter</h4>
+                    <p class="text-gray-400 mb-4">Stay updated with the latest AI innovations and summit news.</p>
+                    <div class="flex">
+                        <input type="email" data-mock="true" placeholder="Your email" class="flex-1 px-4 py-2 bg-slate-700 border border-slate-600 rounded-l-lg text-white placeholder-gray-400 focus:border-odisha-gold-500 focus:outline-none">
+                        <button class="bg-odisha-gold-600 hover:bg-odisha-gold-700 text-white px-4 py-2 rounded-r-lg transition-colors">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-slate-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2025 Odisha AI Summit. All rights reserved. Organized with love for technology and heritage.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            // TODO: Implement business logic, API calls, or state management
+            
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Countdown timer animation
+            function updateCountdown() {
+                const countdownElements = {
+                    days: document.getElementById('days'),
+                    hours: document.getElementById('hours'),
+                    minutes: document.getElementById('minutes'),
+                    seconds: document.getElementById('seconds')
+                };
+
+                // TODO: Replace with actual event date calculation
+                let days = parseInt(countdownElements.days.textContent);
+                let hours = parseInt(countdownElements.hours.textContent);
+                let minutes = parseInt(countdownElements.minutes.textContent);
+                let seconds = parseInt(countdownElements.seconds.textContent);
+
+                seconds--;
+                if (seconds < 0) {
+                    seconds = 59;
+                    minutes--;
+                    if (minutes < 0) {
+                        minutes = 59;
+                        hours--;
+                        if (hours < 0) {
+                            hours = 23;
+                            days--;
+                        }
+                    }
+                }
+
+                countdownElements.seconds.textContent = seconds.toString().padStart(2, '0');
+                countdownElements.minutes.textContent = minutes.toString().padStart(2, '0');
+                countdownElements.hours.textContent = hours.toString().padStart(2, '0');
+                countdownElements.days.textContent = days.toString();
+            }
+
+            // Update countdown every second
+            setInterval(updateCountdown, 1000);
+
+            // Speaker card interactions
+            document.querySelectorAll('.speaker-card').forEach(card => {
+                card.addEventListener('click', function() {
+                    // TODO: Implement speaker modal popup with detailed bio
+                    console.log('Speaker card clicked - implement modal');
+                });
+            });
+
+            // Form validation
+            const registrationForm = document.querySelector('#registration form');
+            if (registrationForm) {
+                registrationForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    // TODO: Implement form validation and submission logic
+                    console.log('Registration form submitted - implement validation and API call');
+                });
+            }
+
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector('.md\\:hidden button');
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    // TODO: Implement mobile menu toggle
+                    console.log('Mobile menu toggle clicked');
+                });
+            }
+
+            // Intersection Observer for scroll animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observe sections for animation
+            document.querySelectorAll('section').forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(30px)';
+                section.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                observer.observe(section);
+            });
+        })();
+    </script>
+</body>
+</html>

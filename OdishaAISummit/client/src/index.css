@@ -1,0 +1,297 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap&swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(222.2, 84%, 4.9%);
+  --foreground: hsl(210, 40%, 98%);
+  --card: hsl(222.2, 84%, 4.9%);
+  --card-foreground: hsl(210, 40%, 98%);
+  --popover: hsl(222.2, 84%, 4.9%);
+  --popover-foreground: hsl(210, 40%, 98%);
+  --primary: hsl(42, 93%, 56%);
+  --primary-foreground: hsl(222.2, 84%, 4.9%);
+  --secondary: hsl(217.2, 32.6%, 17.5%);
+  --secondary-foreground: hsl(210, 40%, 98%);
+  --muted: hsl(217.2, 32.6%, 17.5%);
+  --muted-foreground: hsl(215, 20.2%, 65.1%);
+  --accent: hsl(217.2, 32.6%, 17.5%);
+  --accent-foreground: hsl(210, 40%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(217.2, 32.6%, 17.5%);
+  --input: hsl(217.2, 32.6%, 17.5%);
+  --ring: hsl(212.7, 26.8%, 83.9%);
+  --chart-1: hsl(42, 93%, 56%);
+  --chart-2: hsl(149, 100%, 36%);
+  --chart-3: hsl(42, 93%, 56%);
+  --chart-4: hsl(147, 78%, 42%);
+  --chart-5: hsl(341, 75%, 51%);
+  --sidebar: hsl(222.2, 84%, 4.9%);
+  --sidebar-foreground: hsl(210, 40%, 98%);
+  --sidebar-primary: hsl(42, 93%, 56%);
+  --sidebar-primary-foreground: hsl(222.2, 84%, 4.9%);
+  --sidebar-accent: hsl(217.2, 32.6%, 17.5%);
+  --sidebar-accent-foreground: hsl(210, 40%, 98%);
+  --sidebar-border: hsl(217.2, 32.6%, 17.5%);
+  --sidebar-ring: hsl(212.7, 26.8%, 83.9%);
+  --font-sans: 'Inter', sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --font-poppins: 'Poppins', sans-serif;
+  --radius: 0.5rem;
+  
+  /* Odisha AI Summit Custom Colors */
+  --odisha-green-50: hsl(138, 76%, 97%);
+  --odisha-green-100: hsl(141, 84%, 93%);
+  --odisha-green-200: hsl(141, 79%, 85%);
+  --odisha-green-300: hsl(142, 77%, 73%);
+  --odisha-green-400: hsl(142, 69%, 58%);
+  --odisha-green-500: hsl(142, 71%, 45%);
+  --odisha-green-600: hsl(142, 76%, 36%);
+  --odisha-green-700: hsl(142, 72%, 29%);
+  --odisha-green-800: hsl(143, 64%, 24%);
+  --odisha-green-900: hsl(144, 61%, 20%);
+  
+  --odisha-gold-50: hsl(48, 100%, 96%);
+  --odisha-gold-100: hsl(48, 96%, 89%);
+  --odisha-gold-200: hsl(48, 97%, 77%);
+  --odisha-gold-300: hsl(46, 97%, 65%);
+  --odisha-gold-400: hsl(43, 96%, 56%);
+  --odisha-gold-500: hsl(38, 92%, 50%);
+  --odisha-gold-600: hsl(32, 95%, 44%);
+  --odisha-gold-700: hsl(26, 90%, 37%);
+  --odisha-gold-800: hsl(23, 83%, 31%);
+  --odisha-gold-900: hsl(22, 78%, 26%);
+  
+  --magic-purple-500: hsl(263, 70%, 50%);
+  --magic-purple-600: hsl(263, 70%, 45%);
+}
+
+/* Device-Specific Text Rendering Optimizations */
+
+/* Base typography optimization for all devices */
+* {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
+}
+
+/* High-DPI/Retina display optimizations */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  body {
+    -webkit-font-smoothing: subpixel-antialiased;
+    text-rendering: optimizeSpeed;
+  }
+}
+
+/* Mobile device text optimizations */
+@media (max-width: 768px) {
+  body {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  
+  /* Optimize touch-based reading */
+  .mobile-optimized {
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+    word-spacing: 0.05em;
+  }
+}
+
+/* Tablet-specific optimizations */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .tablet-optimized {
+    line-height: 1.5;
+    letter-spacing: 0.005em;
+  }
+}
+
+/* Desktop optimizations */
+@media (min-width: 1025px) {
+  .desktop-optimized {
+    line-height: 1.4;
+    letter-spacing: normal;
+    hyphens: auto;
+    -webkit-hyphens: auto;
+    -ms-hyphens: auto;
+  }
+}
+
+/* Dark mode text optimizations */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Performance optimizations for animations */
+.gpu-accelerated {
+  transform: translateZ(0);
+  will-change: transform;
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Font loading optimization */
+.font-loading {
+  font-display: swap;
+  font-variant-ligatures: common-ligatures;
+}
+
+/* Device-specific font weights */
+@media (max-width: 768px) {
+  .mobile-font-weight {
+    font-weight: 500; /* Slightly bolder for mobile readability */
+  }
+}
+
+@media (min-width: 769px) {
+  .desktop-font-weight {
+    font-weight: 400; /* Normal weight for larger screens */
+  }
+}
+
+/* Reduced motion optimizations */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.dark {
+  --background: hsl(222.2, 84%, 4.9%);
+  --foreground: hsl(210, 40%, 98%);
+  --card: hsl(222.2, 84%, 4.9%);
+  --card-foreground: hsl(210, 40%, 98%);
+  --popover: hsl(222.2, 84%, 4.9%);
+  --popover-foreground: hsl(210, 40%, 98%);
+  --primary: hsl(42, 93%, 56%);
+  --primary-foreground: hsl(222.2, 84%, 4.9%);
+  --secondary: hsl(217.2, 32.6%, 17.5%);
+  --secondary-foreground: hsl(210, 40%, 98%);
+  --muted: hsl(217.2, 32.6%, 17.5%);
+  --muted-foreground: hsl(215, 20.2%, 65.1%);
+  --accent: hsl(217.2, 32.6%, 17.5%);
+  --accent-foreground: hsl(210, 40%, 98%);
+  --destructive: hsl(0, 62.8%, 30.6%);
+  --destructive-foreground: hsl(210, 40%, 98%);
+  --border: hsl(217.2, 32.6%, 17.5%);
+  --input: hsl(217.2, 32.6%, 17.5%);
+  --ring: hsl(212.7, 26.8%, 83.9%);
+  --chart-1: hsl(42, 93%, 56%);
+  --chart-2: hsl(149, 100%, 36%);
+  --chart-3: hsl(42, 93%, 56%);
+  --chart-4: hsl(147, 78%, 42%);
+  --chart-5: hsl(341, 75%, 51%);
+  --sidebar: hsl(222.2, 84%, 4.9%);
+  --sidebar-foreground: hsl(210, 40%, 98%);
+  --sidebar-primary: hsl(42, 93%, 56%);
+  --sidebar-primary-foreground: hsl(222.2, 84%, 4.9%);
+  --sidebar-accent: hsl(217.2, 32.6%, 17.5%);
+  --sidebar-accent-foreground: hsl(210, 40%, 98%);
+  --sidebar-border: hsl(217.2, 32.6%, 17.5%);
+  --sidebar-ring: hsl(212.7, 26.8%, 83.9%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+  }
+}
+
+@layer components {
+  .hero-bg {
+    background: linear-gradient(135deg, hsl(220, 13%, 13%) 0%, hsl(222, 13%, 8%) 50%, hsl(225, 13%, 5%) 100%);
+  }
+  
+  .cultural-pattern {
+    background-image: 
+      radial-gradient(circle at 25% 25%, var(--odisha-gold-400) 2px, transparent 2px),
+      radial-gradient(circle at 75% 75%, var(--odisha-gold-400) 1px, transparent 1px);
+    background-size: 50px 50px;
+    background-position: 0 0, 25px 25px;
+    opacity: 0.1;
+  }
+  
+  .speaker-card {
+    transition: all 0.3s ease;
+  }
+  
+  .speaker-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(234, 179, 8, 0.3);
+  }
+  
+  .nav-link {
+    position: relative;
+    transition: all 0.3s ease;
+  }
+  
+  .nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 50%;
+    background-color: var(--odisha-gold-500);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+  }
+  
+  .nav-link:hover::after {
+    width: 100%;
+  }
+  
+  .glow-effect {
+    animation: glow 2s ease-in-out infinite alternate;
+  }
+  
+  @keyframes glow {
+    from { 
+      box-shadow: 0 0 20px var(--odisha-gold-500); 
+    }
+    to { 
+      box-shadow: 0 0 30px var(--odisha-gold-500), 0 0 40px var(--odisha-gold-500); 
+    }
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+  
+  @keyframes particle {
+    0% { 
+      transform: translateY(100vh) rotate(0deg); 
+      opacity: 1; 
+    }
+    100% { 
+      transform: translateY(-100vh) rotate(360deg); 
+      opacity: 0; 
+    }
+  }
+  
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-particle {
+    animation: particle 8s linear infinite;
+  }
+}
